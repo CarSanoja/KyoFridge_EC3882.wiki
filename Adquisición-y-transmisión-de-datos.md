@@ -53,3 +53,10 @@ Para realizar el envio de la trama, se recorre cada parte de la lista y se enví
 			do{
 	  		error = AS1_SendChar(tADC[0]);
 i=i+1;}while(error!=ERR_OK);}`
+
+### Resultados
+
+Para observar las señales enviadas a través del puerto serial se desarrollo un script en python para hacer la recepción serial del contenido.
+[Script Receptor Python](https://github.com/CarSanoja/KyoFridge_EC3882/blob/master/src/Serial_Communication_Oscilloscope.ipynb)
+![https://github.com/CarSanoja/KyoFridge_EC3882/blob/master/src/Serial_Communication_Result.png](Serial communication Results)
+En la imagen se puede apreciar como son eviados los datos por serial y se recibe la trama en el orden deseado.
