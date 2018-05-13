@@ -11,15 +11,18 @@ Para realizar la adquisición de señales analógicas provenientes del ADC se ut
 	}VALOR;`
 `	volatile VALOR iADC, aux1, iADC2, aux2;`
 * Medición del ADC:
+De forma general se utiliza una previsión ante posibles errores de lectura a través de un Do-While. Se lee el canal del ADC:
 `
 do{
 error	= AD1_MeasureChan(TRUE, 0);
-}while(error!=ERR_OK);
-do{
+}while(error!=ERR_OK);`
+Se guarda el valor en la variable iADC
+`do{
    error = AD1_GetChanValue16(0, &iADC);
-}while(error!=ERR_OK);
-iADC.u16 = iADC.u16 >> 4;
-iADC.u16 = iADC.u16 & 0xFFF;
-`
+}while(error!=ERR_OK);`
+Dado que el ADc hace un corrimiento de 4 bits a la izquierda cuando lee, se corrige ese error haciendo un shift a la derecha por la misma cantidad.
+`iADC.u16 = iADC.u16 >> 4;
+iADC.u16 = iADC.u16 & 0xFFF;`
+
 
 ### Protocolo
