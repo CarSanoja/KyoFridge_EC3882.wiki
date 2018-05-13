@@ -31,3 +31,7 @@ d1 = 0x5F;
 } else {LED1 = OFF;d1 = 0x1F;}`
 
 ### Protocolo
+Dado que el ADC se configura para recibir 12 bits y por el canal solo pueden ser enviadas 8 por paquete, se debe acondicionar la señal para que el receptor pueda entender la información.
+El protocolo a utilizar consiste en un encabezado y un patron para identificar bits digitales y analógicos.
+`Encabezado: F# donde # es el numero de bloques a ser enviados.`
+![](https://drive.google.com/open?id=1rYleLnwSYxzBOQnS1jcWuIdoVpBTv5PE)
