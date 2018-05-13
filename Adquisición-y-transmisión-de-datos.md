@@ -56,7 +56,6 @@ i=i+1;}while(error!=ERR_OK);}`
 
 ### Resultados
 
-Para observar las señales enviadas a través del puerto serial se desarrollo un script en python para hacer la recepción serial del contenido.
-![Serial communication Result](https://github.com/CarSanoja/KyoFridge_EC3882/blob/master/src/Serial_Communication_Oscilloscope.ipynb)
-
+Para observar las señales enviadas a través del puerto serial se desarrollo un script en python para hacer la recepción serial del contenido. [Script Receptor Serial communication](https://github.com/CarSanoja/KyoFridge_EC3882/blob/master/src/Serial_Communication_Oscilloscope.ipynb)
 En la imagen se puede apreciar como son eviados los datos por serial y se recibe la trama en el orden deseado.
+![CommunicationResult](https://github.com/CarSanoja/KyoFridge_EC3882/blob/master/src/Serial_Communication_Result.png)
