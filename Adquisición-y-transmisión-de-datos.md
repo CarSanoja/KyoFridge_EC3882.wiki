@@ -20,7 +20,7 @@ Se guarda el valor en la variable iADC
 `do{
    error = AD1_GetChanValue16(0, &iADC);
 }while(error!=ERR_OK);`
-Dado que el ADc hace un corrimiento de 4 bits a la izquierda cuando lee, se corrige ese error haciendo un shift a la derecha por la misma cantidad.
+La información de los sensores analógicos está contenida en 2 bytes. Una vez que el ADC convierte el valor medido, es necesario hacer un shift hacia la derecha cuatro veces, ya que la función “GetChanValue16” hace lo contrario al terminar la conversión, por lo que es necesario reacomodarlo. 
 `iADC.u16 = iADC.u16 >> 4;
 iADC.u16 = iADC.u16 & 0xFFF;`
 
@@ -35,3 +35,21 @@ Dado que el ADC se configura para recibir 12 bits y por el canal solo pueden ser
 El protocolo a utilizar consiste en un encabezado y un patron para identificar bits digitales y analógicos.
 `Encabezado: F# donde # es el numero de bloques a ser enviados.`
 ![](https://github.com/CarSanoja/KyoFridge_EC3882/blob/master/src/protocol.png)
+
+El protocolo se implementó de la siguiente forma:
+* Para poder enviar una trama por serial compuesta por 2 bytes y un encabezado se define una lista que contenga todos los datos almacenados en un solo lugar importamnte notar que se envia datos tipo caracter.
+`unsigned char tADC[5] = {0xF5,0x60,0x00,0x00,0x00};`
+`aux1.u16 = iADC.u16 >> 7; // Los ultimos 5 bits se aislan haciendo shift de 7 a la derecha
+aux1.u16 = aux1.u16 & 0x1F; // Aqui estan los primeros 5 bits
+iADC.u16 = iADC.u16 & 0x0EF; // Aqui estan los otros 7 bits
+tADC[1] = tADC[1] | aux1.u16; // Se guardan los 5 bits
+tADC[2] = tADC[2] | iADC.u16; //Se guardan los 7 bits `
+
+Los bits ya codificados se guardan en la lista donde se simula el orden del protocolo.
+
+### Transmisión de datos
+Para realizar el envio de la trama, se recorre cada parte de la lista y se envían por separado tomando en consideración la tasa de muestreo y las interrupciones.
+`if (i==0){
+			do{
+	  		error = AS1_SendChar(tADC[0]);
+i=i+1;}while(error!=ERR_OK);}`
