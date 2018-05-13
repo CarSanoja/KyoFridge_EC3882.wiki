@@ -24,5 +24,10 @@ Dado que el ADc hace un corrimiento de 4 bits a la izquierda cuando lee, se corr
 `iADC.u16 = iADC.u16 >> 4;
 iADC.u16 = iADC.u16 & 0xFFF;`
 
+Para realizar la adquisición de señales digitales, se analiza el puerto del boton para saber en que momento fue presionado, cambiar el estado y encender un led para comprobar su funcionamiento.
+`if (SW1) {
+LED1 = ON;
+d1 = 0x5F;
+} else {LED1 = OFF;d1 = 0x1F;}`
 
 ### Protocolo
