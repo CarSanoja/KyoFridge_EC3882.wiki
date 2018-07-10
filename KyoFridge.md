@@ -1,3 +1,3 @@
 ### **Descripción**
-El sistema consiste en una planta (una nevera) en la que el usuario obtiene información sobre su estado actual. Se plantea que la planta sea capaz de proporcionar información sobre su temperatura, luminosidad. Finalmente, como sensor extra se plantea que el sistema adquiera comandos de voz del usuario mediante un micronofo. De igual forma, se plantea que el sistema responda a dichos estímulos mediante luces led y cornetas. Como parte final y bonus del proyecto, se le añadirá al sistema una cámara USB para detectar y determinar la cantidad de objetos disponibles en el entorno para notificarlo al usuario mediante una aplicación móvil.
+
 
