@@ -9,9 +9,9 @@ La interfaz gráfica fué desarrollada utilizando un lenguaje de alto nivel, pyt
 * Respuesta del actuador: muestra que fruta se encuentra dentro de la nevera.
 
 <p align="center">
-  <img width="100" height="100" src="https://github.com/CarSanoja/KyoFridge_EC3882/blob/master/src/wiki_image/dash_before.png">
+  <img width="500" height="500" src="https://github.com/CarSanoja/KyoFridge_EC3882/blob/master/src/wiki_image/dash_before.png">
 </p>
 
 <p align="center">
-  <img width="100" height="100" src="https://github.com/CarSanoja/KyoFridge_EC3882/blob/master/src/wiki_image/dash_act.png">
+  <img width="500" height="500" src="https://github.com/CarSanoja/KyoFridge_EC3882/blob/master/src/wiki_image/dash_act.png">
 </p>
