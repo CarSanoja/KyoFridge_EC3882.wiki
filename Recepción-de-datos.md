@@ -6,7 +6,7 @@ La recepción de los datos conlleva los siguientes pasos:\
 <p align="center">
   <img width="100" height="100" src="encabezado">
 </p>
-2.  **Análisis de Encabezado** Debido a que la información en el mensaje varía cada 4 segundos se debe determinar cual de ellos es el recibido. \
+1. **Análisis de Encabezado** Debido a que la información en el mensaje varía cada 4 segundos se debe determinar cual de ellos es el recibido. \
 * Si el encabezado recibido es igual a "245", se estan recibiendo los dos canales completos.\
 * Si el encabezado recibido es igual a "243", se esta recibiendo sólo el primer canal.\
 
