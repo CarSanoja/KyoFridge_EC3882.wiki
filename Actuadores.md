@@ -2,7 +2,7 @@
 
 Cuando la señal de habilitación es activada y procesada a través del micrófono, se activa la cámara. Una vez es recibida la señal, se toma una foto al interior de la nevera, se procesa, y se refleja el contenido de la misma en la interfaz.\
 Las herramientas utilizadas para el análisis fueron: OpenCV y TensorFlow.
-* OpenCV: OpenCV (Open Source Computer Vision Library) is an open source computer vision and machine learning software library. OpenCV was built to provide a common infrastructure for computer vision applications and to accelerate the use of machine perception in the commercial products. 
+* OpenCV: (Open Source Computer Vision Library) is an open source computer vision and machine learning software library. OpenCV was built to provide a common infrastructure for computer vision applications and to accelerate the use of machine perception in the commercial products. 
 * TensorFlow: TensorFlow is an open source software library for numerical computation using data-flow graphs. 
 
 Para la detección y clasificación del ojeto se utilizó una técnica que involucra redes neuronales convolucionales. Las redes neuronales convolucionales consisten en múltiples capas de filtros convolucionales de una o mas dimensiones. Despues de cada capa, por lo general se añade una funcion para realizar un mapeo causal no-lineal.
