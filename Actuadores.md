@@ -12,5 +12,5 @@ Como redes de clasificacion, al principio se encuentra la fase de extracción de
 Estructura:
 
 <p align="center">
-  <img width="500" height="500" src="https://github.com/CarSanoja/KyoFridge_EC3882/blob/master/src/wiki_image/NN.png">
+  <img width="800" height="500" src="https://github.com/CarSanoja/KyoFridge_EC3882/blob/master/src/wiki_image/NN.png">
 </p>
