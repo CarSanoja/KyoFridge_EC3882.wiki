@@ -18,5 +18,5 @@ Decodificar los datos: En esta etapa se realiza la separación de los datos del 
 </p>
 Guardar los datos: finalmente, una vez los datos fueron separados del mensaje, se guardan en una lista para posteriores análisis y se retorna al paso 1.
 <p align="center">
-  <img width="400" height="100" src="https://github.com/CarSanoja/KyoFridge_EC3882/blob/master/src/wiki_image/gua_enc.png">
+  <img width="700" height="100" src="https://github.com/CarSanoja/KyoFridge_EC3882/blob/master/src/wiki_image/gua_enc.png">
 </p>
