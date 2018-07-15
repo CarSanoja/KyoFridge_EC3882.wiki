@@ -10,13 +10,13 @@ La recepción de los datos conlleva los siguientes pasos:\
 * Si el encabezado recibido es igual a "245", se estan recibiendo los dos canales completos.\
 * Si el encabezado recibido es igual a "243", se esta recibiendo sólo el primer canal.\
 <p align="center">
-  <img width="100" height="100" src="https://github.com/CarSanoja/KyoFridge_EC3882/blob/master/src/wiki_image/anal_enc.png">
+  <img width="200" height="100" src="https://github.com/CarSanoja/KyoFridge_EC3882/blob/master/src/wiki_image/anal_enc.png">
 </p>
 * Decodificar los datos: En esta etapa se realiza la separación de los datos del canal recibido.
 <p align="center">
-  <img width="100" height="100" src="https://github.com/CarSanoja/KyoFridge_EC3882/blob/master/src/wiki_image/deco_enc.png">
+  <img width="300" height="100" src="https://github.com/CarSanoja/KyoFridge_EC3882/blob/master/src/wiki_image/deco_enc.png">
 </p>
 * Guardar los datos: finalmente, una vez los datos fueron separados del mensaje, se guardan en una lista para posteriores análisis y se retorna al paso 1.
 <p align="center">
-  <img width="100" height="100" src="https://github.com/CarSanoja/KyoFridge_EC3882/blob/master/src/wiki_image/gua_enc.png">
+  <img width="400" height="100" src="https://github.com/CarSanoja/KyoFridge_EC3882/blob/master/src/wiki_image/gua_enc.png">
 </p>
