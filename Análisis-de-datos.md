@@ -22,7 +22,7 @@ El electret es el segundo sensor analógico. A través de él se detecta una se�
   Dato_normalizado:  dato_recibido*(3/4096)
 </p>
 2. Para distinguir entre una señal constante (no sonido) y la señal de activación se utilizó un anális de amplitud a través de histrogramas.\
-En estadística, un histograma es una representación gráfica de una variable en forma de barras, donde la superficie de cada barra es proporcional a la frecuencia de los valores representados. Por ello, cuando se esta recibiendo un valor constante teóricamente, la información estará centrada en un sólo rango de valores de frecuencia.\ 
+En estadística, un histograma es una representación gráfica de una variable en forma de barras, donde la superficie de cada barra es proporcional a la frecuencia de los valores representados. Por ello, cuando se esta recibiendo un valor constante teóricamente, la información estará centrada en un sólo rango de valores de frecuencia.
 
 <p align="center">
   <img width="800" height="400" src="https://github.com/CarSanoja/KyoFridge_EC3882/blob/master/src/wiki_image/hist_one.png">
